@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.1 - 2026-12-30
+
+- Add Home Assistant MQTT `switch` entities (`SNMP SET`) support
+- Add `write_community` option for targets
+
 ## 2026.6.1 - 2026-06-30
 
 - Add `state_class` option for sensors
