@@ -62,9 +62,7 @@ targets:
     auth_protocol: sha  # Optional: set the auth protocol for SNMPv3, one of sha or md5
     priv_key: password  # Optional: set the privilege password for SNMPv3
     priv_protocol: des  # Optional: set the privilege protocol for SNMPv3, one of des, aes, aes256b or aes256r
-    version: "2c"  # Optional: 1, 2c or 3 (default: 1)
-    community: public  # Optional: read community (default: public)
-    write_community: private  # Optional: write community for v1/v2c    
+    version: "3"  # Optional: 1, 2c or 3 (default: 1)
     sensors:
       - oid: 1.3.6.1.2.1.25.1.1.0  # Required: SNMP oid
         name: Raspberry Pi Uptime  # Required: sensor name
@@ -97,6 +95,8 @@ targets:
   - host: 192.168.0.3
     name: Raspberry Pi 2
     version: 2c
+    community: public  # Optional: read community (default: public)
+    write_community: private  # Optional: write community for v1/v2c    
     sensors:
       - oid: 1.3.6.1.2.1.25.1.1.0
         name: Raspberry Pi 2 Uptime
