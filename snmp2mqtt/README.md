@@ -20,7 +20,7 @@ Helps significantly increase the loading speed of Home Assistant when the SNMP t
 
 ## Confururation settings
 
-```
+```yaml
 mqtt:
   host: 192.168.1.5  # Optional: broker URL or IP address (default: localhost)
   port: 1884  # Optional: broker port (default: 1883 or 8883 for TLS connections)
@@ -49,7 +49,7 @@ log: debug  # Optional: debug, info, warning or error (default: info)
 
 ## Targets file
 
-```
+```yaml
 targets:
   - host: 192.168.0.2  # Required: target IP address
     name: Raspberry Pi  # Optional: target name
