@@ -29,7 +29,7 @@ Add the repository URL under **Supervisor → App Store** in your Home Assistant
 
 Configure the app via your Home Assistant front-end under **Supervisor → Dashboard → SNMP2MQTT**.
 
-```
+```yaml
 mqtt:
   host: 192.168.1.5 # Optional: broker URL or IP address (default: localhost)
   port: 1884 # Optional: broker port (default: 1883 or 8883 for TLS connections)
@@ -58,7 +58,7 @@ log: debug # Optional: debug, info, warning or error (default: info)
 
 ## Targets file
 
-```
+```yaml
 targets:
   - host: 192.168.0.2 # Required: target IP address
     name: Raspberry Pi # Optional: target name
